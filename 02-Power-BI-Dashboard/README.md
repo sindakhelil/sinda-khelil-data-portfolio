@@ -1,5 +1,7 @@
 # Superstore Sales Dashboard
+## Dashboard Preview
 
+![Superstore Dashboard](capture dashboard.png)
 ## Project Overview
 
 This project presents an interactive sales dashboard developed using Microsoft Power BI.
